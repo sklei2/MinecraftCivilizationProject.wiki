@@ -7,7 +7,7 @@ The Minecraft Civilization Project just makes life in Minecraft more "interestin
 So in other (less aggressive) words, our goal is to create villagers who interact with the world on a much larger scale. The broad idea is to have the a starting village or a collection of huts that a group of villagers inhabit. By gathering resources, the villagers will be able to grow their tiny settlement larger and larger. They can make better buildings, produce troops, and improve their technology. They will eventually defend their village from aggressors and might go as far as raiding players for resources.
   
 
-More information about our goals can be found [[here|Goals]].
+Our current progress can be found [[here|Goals]].
 
 
 
