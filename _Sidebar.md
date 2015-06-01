@@ -1,5 +1,5 @@
-[[Home|Home]]  
+**[[Home|Home]]**  
 
-[[Goals|Goals]]  
+**[[Goals|Goals]]**  
 
-[[About Us|About Us]]  
+**[[About Us|About Us]]**  
