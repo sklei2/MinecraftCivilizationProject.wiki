@@ -8,7 +8,7 @@ The beginnings of civilization:
 * A king villager that will run the village
 * Peasant Villagers will do the work for the village
 * Peasants will be able to collect resources such as wood and dirt
-* Peasants will bring back resources to a storage building
+* Peasants will bring resources back to a storage building
 * The village can add a building when enough resources have been gathered
 
 ### Weaknesses (just a few of many):
