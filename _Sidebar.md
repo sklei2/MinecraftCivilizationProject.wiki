@@ -2,6 +2,6 @@
 
 **[[Goals|Goals]]**
 
-**[[Suggestions|Suggestions]]**
+**[[Suggestions|Features Under Consideration]]**
 
 **[[About Us|About Us]]**  
