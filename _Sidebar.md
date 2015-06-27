@@ -1,5 +1,7 @@
 **[[Home|Home]]**  
 
-**[[Goals|Goals]]**  
+**[[Goals|Goals]]**
+
+**[[Suggestions|Suggestions]]**
 
 **[[About Us|About Us]]**  
