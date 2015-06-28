@@ -7,6 +7,6 @@
 
 3. Learn how to ride a horse and shoot a bow at the same time.
 
-4. Follow these steps EXACTLY so that we can all work on this.
+4. Follow [[these steps|Source Control]] EXACTLY so that we can all work on this.
 
 5. Get to work!
