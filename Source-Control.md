@@ -8,7 +8,7 @@ I'm assuming that you already have minecraft installed (or at least have the jar
 at http://files.minecraftforge.net/
 
 2. run the forge-installer.jar and just keep hitting next. To run in the terminal just cd to
-whereever the installer.jar is and then type "java -jar *.jar" where the * should be whater
+wherever the installer.jar is and then type "java -jar *.jar" where the * should be whatever
 the name of the jar is.
 
 3. put the forge-src.zip into a folder on the desktop called "MinecraftCivilizationProject".
