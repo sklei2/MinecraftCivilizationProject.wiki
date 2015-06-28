@@ -7,8 +7,11 @@
 
 ###What Should be Documented
 The code should be reasonably javadoced
+
 The wiki should be updated when you discover something
+
 The wiki should be updated when you implement or begin implementing something
+
 
 ###Hopes and Dreams
 For every new feature, we create a new page on this wiki so that we can keep track of what has been done and it will serve as a help page on what our mod can do!!!
