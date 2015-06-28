@@ -4,6 +4,8 @@
 
 **[[Suggestions|Features Under Consideration]]**
 
-**[[About Us|About Us]]**  
-
 **[[Join the Cause|Join the Cause]]**
+
+**[[About Us|About Us]]** 
+
+**[[Technical Support|Technical Support]]**
