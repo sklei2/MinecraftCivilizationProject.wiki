@@ -10,6 +10,10 @@ _Lessons we have learned, often the hard way._
 [[How to Deploy the Mod|Deployment]]
 
 ***
+### Documentation
+[[Goals|Documentation]]
+
+***
 ### Minecraft Forge
 
 ***
